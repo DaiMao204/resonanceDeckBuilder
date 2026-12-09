@@ -2675,6 +2675,12 @@
     "desc": "break_desc_12100379",
     "attributeList": []
   },
+  "12100380": {
+    "id": 12100380,
+    "name": "break_name_12100380",
+    "desc": "break_desc_12100380",
+    "attributeList": []
+  },
   "12100381": {
     "id": 12100381,
     "name": "break_name_12100381",
@@ -2739,6 +2745,18 @@
     "desc": "break_desc_12100388",
     "attributeList": []
   },
+  "12100389": {
+    "id": 12100389,
+    "name": "break_name_12100389",
+    "desc": "break_desc_12100389",
+    "attributeList": []
+  },
+  "12100390": {
+    "id": 12100390,
+    "name": "break_name_12100390",
+    "desc": "break_desc_12100390",
+    "attributeList": []
+  },
   "12100391": {
     "id": 12100391,
     "name": "break_name_12100391",
@@ -2763,6 +2781,12 @@
     "desc": "break_desc_12100394",
     "attributeList": []
   },
+  "12100395": {
+    "id": 12100395,
+    "name": "break_name_12100395",
+    "desc": "break_desc_12100395",
+    "attributeList": []
+  },
   "12100396": {
     "id": 12100396,
     "name": "break_name_12100396",
@@ -2774,6 +2798,28 @@
     "name": "break_name_12100397",
     "desc": "break_desc_12100397",
     "attributeList": []
+  },
+  "12100398": {
+    "id": 12100398,
+    "name": "break_name_12100398",
+    "desc": "break_desc_12100398",
+    "attributeList": [
+      {
+        "attributeType": "Atk",
+        "numType": "Number",
+        "num_SN": 1500000
+      },
+      {
+        "attributeType": "Def",
+        "numType": "Number",
+        "num_SN": 1500000
+      },
+      {
+        "attributeType": "HpMax",
+        "numType": "Percent",
+        "num_SN": 1500
+      }
+    ]
   },
   "12100399": {
     "id": 12100399,
@@ -2787,6 +2833,12 @@
     "desc": "break_desc_12100400",
     "attributeList": []
   },
+  "12100401": {
+    "id": 12100401,
+    "name": "break_name_12100401",
+    "desc": "break_desc_12100401",
+    "attributeList": []
+  },
   "12100402": {
     "id": 12100402,
     "name": "break_name_12100402",
@@ -2797,6 +2849,24 @@
     "id": 12100403,
     "name": "break_name_12100403",
     "desc": "break_desc_12100403",
+    "attributeList": []
+  },
+  "12100404": {
+    "id": 12100404,
+    "name": "break_name_12100404",
+    "desc": "break_desc_12100404",
+    "attributeList": []
+  },
+  "12100405": {
+    "id": 12100405,
+    "name": "break_name_12100405",
+    "desc": "break_desc_12100405",
+    "attributeList": []
+  },
+  "12100406": {
+    "id": 12100406,
+    "name": "break_name_12100406",
+    "desc": "break_desc_12100406",
     "attributeList": []
   },
   "12100407": {
@@ -2919,10 +2989,44 @@
     "desc": "break_desc_12100422",
     "attributeList": []
   },
+  "12100423": {
+    "id": 12100423,
+    "name": "break_name_12100423",
+    "desc": "break_desc_12100423",
+    "attributeList": []
+  },
   "12100424": {
     "id": 12100424,
     "name": "break_name_12100424",
     "desc": "break_desc_12100424",
+    "attributeList": []
+  },
+  "12100425": {
+    "id": 12100425,
+    "name": "break_name_12100425",
+    "desc": "break_desc_12100425",
+    "attributeList": [
+      {
+        "attributeType": "Atk",
+        "numType": "Number",
+        "num_SN": 1500000
+      },
+      {
+        "attributeType": "Def",
+        "numType": "Number",
+        "num_SN": 1500000
+      },
+      {
+        "attributeType": "HpMax",
+        "numType": "Percent",
+        "num_SN": 1500
+      }
+    ]
+  },
+  "12100426": {
+    "id": 12100426,
+    "name": "break_name_12100426",
+    "desc": "break_desc_12100426",
     "attributeList": []
   },
   "12100427": {

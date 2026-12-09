@@ -10053,5 +10053,105 @@
     "name": "char_name_10001534",
     "identity": "char_identity_10001534",
     "ability": "char_ability_10001534"
+  },
+  "10001593": {
+    "id": 10001593,
+    "quality": "FiveStar",
+    "sideId": 12602257,
+    "passiveSkillList": [
+      {
+        "skillId": 12305321
+      }
+    ],
+    "skillList": [
+      {
+        "num": 2,
+        "skillId": 12305263
+      },
+      {
+        "num": 1,
+        "skillId": 12305282
+      },
+      {
+        "num": 1,
+        "skillId": 12305284
+      }
+    ],
+    "hp_SN": 90000000,
+    "def_SN": 900000,
+    "atk_SN": 900000,
+    "atkSpeed_SN": 1000000,
+    "luck_SN": 0,
+    "talentList": [
+      {
+        "talentId": 12800797
+      },
+      {
+        "talentId": 12800798
+      },
+      {
+        "talentId": 12800795
+      },
+      {
+        "talentId": 12800799
+      },
+      {
+        "talentId": 12800796
+      }
+    ],
+    "breakthroughList": [
+      {
+        "breakthroughId": 12100405
+      },
+      {
+        "breakthroughId": 12100423
+      },
+      {
+        "breakthroughId": 12100406
+      },
+      {
+        "breakthroughId": 12100425
+      },
+      {
+        "breakthroughId": 12100426
+      },
+      {
+        "breakthroughId": 12100404
+      }
+    ],
+    "line": 2,
+    "subLine": 460,
+    "controllerId": 10300736,
+    "equipmentSlotList": [
+      {
+        "tagID": 12600155
+      },
+      {
+        "tagID": 12600161
+      },
+      {
+        "tagID": 12600162
+      }
+    ],
+    "homeSkillList": [
+      {
+        "id": 83900307,
+        "nextIndex": 3,
+        "resonanceLv": 1
+      },
+      {
+        "id": 83900308,
+        "nextIndex": 0,
+        "resonanceLv": 4
+      },
+      {
+        "id": 83900309,
+        "nextIndex": -1,
+        "resonanceLv": 5
+      }
+    ],
+    "name": "char_name_10001593",
+    "identity": "char_identity_10001593",
+    "ability": "char_ability_10001593"
   }
 }

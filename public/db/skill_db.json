@@ -69931,28 +69931,7 @@
   "12302097": {
     "id": 12302097,
     "mod": "被动技能",
-    "ExSkillList": [
-      {
-        "ExSkillName": 12300726,
-        "isNeturality": true
-      },
-      {
-        "ExSkillName": 12300751,
-        "isNeturality": true
-      },
-      {
-        "ExSkillName": 12300749,
-        "isNeturality": true
-      },
-      {
-        "ExSkillName": 12300750,
-        "isNeturality": true
-      },
-      {
-        "ExSkillName": 12300752,
-        "isNeturality": true
-      }
-    ],
+    "ExSkillList": [],
     "desParamList": [],
     "skillParamList": [
       {
@@ -117817,28 +117796,7 @@
   "12304621": {
     "id": 12304621,
     "mod": "被动技能",
-    "ExSkillList": [
-      {
-        "ExSkillName": 12300726,
-        "isNeturality": true
-      },
-      {
-        "ExSkillName": 12300751,
-        "isNeturality": true
-      },
-      {
-        "ExSkillName": 12300749,
-        "isNeturality": true
-      },
-      {
-        "ExSkillName": 12300750,
-        "isNeturality": true
-      },
-      {
-        "ExSkillName": 12300752,
-        "isNeturality": true
-      }
-    ],
+    "ExSkillList": [],
     "desParamList": [],
     "skillParamList": [
       {
@@ -124540,6 +124498,178 @@
     "detailDescription": "skill_detailDescription_12305042",
     "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305042"
   },
+  "12305043": {
+    "id": 12305043,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600639,
+    "desParamList": [
+      {
+        "isPercent": false,
+        "param": "B"
+      }
+    ],
+    "skillParamList": [
+      {
+        "skillRateA_SN": 80000,
+        "skillRateB_SN": 60000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 84000,
+        "skillRateB_SN": 60000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 88000,
+        "skillRateB_SN": 60000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 92000,
+        "skillRateB_SN": 60000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 96000,
+        "skillRateB_SN": 60000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 100000,
+        "skillRateB_SN": 60000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 104000,
+        "skillRateB_SN": 60000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 108000,
+        "skillRateB_SN": 60000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 112000,
+        "skillRateB_SN": 60000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 116000,
+        "skillRateB_SN": 60000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 120000,
+        "skillRateB_SN": 60000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      }
+    ],
+    "name": "skill_name_12305043",
+    "description": "skill_description_12305043",
+    "detailDescription": "skill_detailDescription_12305043",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305043"
+  },
   "12305044": {
     "id": 12305044,
     "mod": "被动技能",
@@ -127072,6 +127202,178 @@
     "detailDescription": "skill_detailDescription_12305169",
     "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305169"
   },
+  "12305170": {
+    "id": 12305170,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600640,
+    "desParamList": [
+      {
+        "isPercent": true,
+        "param": "A"
+      }
+    ],
+    "skillParamList": [
+      {
+        "skillRateA_SN": 300,
+        "skillRateB_SN": 100000,
+        "skillRateC_SN": 400000,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 300,
+        "skillRateB_SN": 105000,
+        "skillRateC_SN": 420000,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 300,
+        "skillRateB_SN": 110000,
+        "skillRateC_SN": 440000,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 300,
+        "skillRateB_SN": 115000,
+        "skillRateC_SN": 460000,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 300,
+        "skillRateB_SN": 120000,
+        "skillRateC_SN": 480000,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 300,
+        "skillRateB_SN": 125000,
+        "skillRateC_SN": 500000,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 300,
+        "skillRateB_SN": 130000,
+        "skillRateC_SN": 520000,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 300,
+        "skillRateB_SN": 135000,
+        "skillRateC_SN": 540000,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 300,
+        "skillRateB_SN": 140000,
+        "skillRateC_SN": 560000,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 300,
+        "skillRateB_SN": 145000,
+        "skillRateC_SN": 580000,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 300,
+        "skillRateB_SN": 150000,
+        "skillRateC_SN": 600000,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      }
+    ],
+    "name": "skill_name_12305170",
+    "description": "skill_description_12305170",
+    "detailDescription": "skill_detailDescription_12305170",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305170"
+  },
   "12305171": {
     "id": 12305171,
     "mod": "被动技能",
@@ -128736,6 +129038,35 @@
     "detailDescription": "skill_detailDescription_12305262",
     "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305262"
   },
+  "12305263": {
+    "id": 12305263,
+    "mod": "主动技能",
+    "ExSkillList": [
+      {
+        "ExSkillName": 12305278,
+        "isNeturality": false
+      },
+      {
+        "ExSkillName": 12305279,
+        "isNeturality": false
+      },
+      {
+        "ExSkillName": 12305280,
+        "isNeturality": false
+      },
+      {
+        "ExSkillName": 12305281,
+        "isNeturality": false
+      }
+    ],
+    "cardID": 10600641,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305263",
+    "description": "skill_description_12305263",
+    "detailDescription": "skill_detailDescription_12305263",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305263"
+  },
   "12305264": {
     "id": 12305264,
     "mod": "被动技能",
@@ -128846,6 +129177,18 @@
     "detailDescription": "skill_detailDescription_12305268",
     "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305268"
   },
+  "12305269": {
+    "id": 12305269,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600652,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305269",
+    "description": "skill_description_12305269",
+    "detailDescription": "skill_detailDescription_12305269",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305269"
+  },
   "12305270": {
     "id": 12305270,
     "mod": "被动技能",
@@ -128939,6 +129282,233 @@
     "detailDescription": "skill_detailDescription_12305276",
     "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305276"
   },
+  "12305277": {
+    "id": 12305277,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600644,
+    "desParamList": [],
+    "skillParamList": [
+      {
+        "skillRateA_SN": 100000,
+        "skillRateB_SN": 600000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 103000,
+        "skillRateB_SN": 618000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 106000,
+        "skillRateB_SN": 636000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 109000,
+        "skillRateB_SN": 654000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 112000,
+        "skillRateB_SN": 672000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 115000,
+        "skillRateB_SN": 690000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 118000,
+        "skillRateB_SN": 708000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 121000,
+        "skillRateB_SN": 726000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 124000,
+        "skillRateB_SN": 744000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 127000,
+        "skillRateB_SN": 762000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      },
+      {
+        "skillRateA_SN": 130000,
+        "skillRateB_SN": 780000,
+        "skillRateC_SN": 0,
+        "skillRateD_SN": 0,
+        "skillRateE_SN": 0,
+        "skillRateF_SN": 0,
+        "skillRateG_SN": 0,
+        "skillRateH_SN": 0,
+        "skillRateI_SN": 0,
+        "skillRateJ_SN": 0,
+        "skillRateL_SN": 0,
+        "skillRateT_SN": 0
+      }
+    ],
+    "name": "skill_name_12305277",
+    "description": "skill_description_12305277",
+    "detailDescription": "skill_detailDescription_12305277",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305277"
+  },
+  "12305278": {
+    "id": 12305278,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600645,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305278",
+    "description": "skill_description_12305278",
+    "detailDescription": "skill_detailDescription_12305278",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305278"
+  },
+  "12305279": {
+    "id": 12305279,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600646,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305279",
+    "description": "skill_description_12305279",
+    "detailDescription": "skill_detailDescription_12305279",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305279"
+  },
+  "12305280": {
+    "id": 12305280,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600647,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305280",
+    "description": "skill_description_12305280",
+    "detailDescription": "skill_detailDescription_12305280",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305280"
+  },
+  "12305281": {
+    "id": 12305281,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600650,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305281",
+    "description": "skill_description_12305281",
+    "detailDescription": "skill_detailDescription_12305281",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305281"
+  },
+  "12305282": {
+    "id": 12305282,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600648,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305282",
+    "description": "skill_description_12305282",
+    "detailDescription": "skill_detailDescription_12305282",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305282"
+  },
   "12305283": {
     "id": 12305283,
     "mod": "被动技能",
@@ -128949,6 +129519,74 @@
     "description": "skill_description_12305283",
     "detailDescription": "skill_detailDescription_12305283",
     "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305283"
+  },
+  "12305284": {
+    "id": 12305284,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600649,
+    "desParamList": [],
+    "skillParamList": [
+      {
+        "skillRateA_SN": 1000000,
+        "skillRateB_SN": 1500000,
+        "skillRateC_SN": 2500000
+      },
+      {
+        "skillRateA_SN": 1030000,
+        "skillRateB_SN": 1545000,
+        "skillRateC_SN": 2575000
+      },
+      {
+        "skillRateA_SN": 1060000,
+        "skillRateB_SN": 1590000,
+        "skillRateC_SN": 2650000
+      },
+      {
+        "skillRateA_SN": 1090000,
+        "skillRateB_SN": 1635000,
+        "skillRateC_SN": 2725000
+      },
+      {
+        "skillRateA_SN": 1120000,
+        "skillRateB_SN": 1680000,
+        "skillRateC_SN": 2800000
+      },
+      {
+        "skillRateA_SN": 1150000,
+        "skillRateB_SN": 1725000,
+        "skillRateC_SN": 2875000
+      },
+      {
+        "skillRateA_SN": 1180000,
+        "skillRateB_SN": 1770000,
+        "skillRateC_SN": 2950000
+      },
+      {
+        "skillRateA_SN": 1210000,
+        "skillRateB_SN": 1815000,
+        "skillRateC_SN": 3025000
+      },
+      {
+        "skillRateA_SN": 1240000,
+        "skillRateB_SN": 1860000,
+        "skillRateC_SN": 3100000
+      },
+      {
+        "skillRateA_SN": 1270000,
+        "skillRateB_SN": 1905000,
+        "skillRateC_SN": 3175000
+      },
+      {
+        "skillRateA_SN": 1300000,
+        "skillRateB_SN": 1950000,
+        "skillRateC_SN": 3250000
+      }
+    ],
+    "name": "skill_name_12305284",
+    "description": "skill_description_12305284",
+    "detailDescription": "skill_detailDescription_12305284",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305284"
   },
   "12305285": {
     "id": 12305285,
@@ -129473,5 +130111,343 @@
     "description": "skill_description_12305311",
     "detailDescription": "skill_detailDescription_12305311",
     "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305311"
+  },
+  "12305312": {
+    "id": 12305312,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600651,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305312",
+    "description": "skill_description_12305312",
+    "detailDescription": "skill_detailDescription_12305312",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305312"
+  },
+  "12305313": {
+    "id": 12305313,
+    "mod": "随机属性技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305313",
+    "description": "skill_description_12305313",
+    "detailDescription": "skill_detailDescription_12305313",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305313"
+  },
+  "12305314": {
+    "id": 12305314,
+    "mod": "随机属性技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305314",
+    "description": "skill_description_12305314",
+    "detailDescription": "skill_detailDescription_12305314",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305314"
+  },
+  "12305315": {
+    "id": 12305315,
+    "mod": "随机属性技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305315",
+    "description": "skill_description_12305315",
+    "detailDescription": "skill_detailDescription_12305315",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305315"
+  },
+  "12305316": {
+    "id": 12305316,
+    "mod": "随机属性技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305316",
+    "description": "skill_description_12305316",
+    "detailDescription": "skill_detailDescription_12305316",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305316"
+  },
+  "12305317": {
+    "id": 12305317,
+    "mod": "随机属性技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305317",
+    "description": "skill_description_12305317",
+    "detailDescription": "skill_detailDescription_12305317",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305317"
+  },
+  "12305318": {
+    "id": 12305318,
+    "mod": "随机属性技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305318",
+    "description": "skill_description_12305318",
+    "detailDescription": "skill_detailDescription_12305318",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305318"
+  },
+  "12305319": {
+    "id": 12305319,
+    "mod": "随机属性技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305319",
+    "description": "skill_description_12305319",
+    "detailDescription": "skill_detailDescription_12305319",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305319"
+  },
+  "12305320": {
+    "id": 12305320,
+    "mod": "随机属性技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305320",
+    "description": "skill_description_12305320",
+    "detailDescription": "skill_detailDescription_12305320",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305320"
+  },
+  "12305321": {
+    "id": 12305321,
+    "mod": "被动技能",
+    "name": "skill_name_12305321",
+    "description": "skill_description_12305321",
+    "detailDescription": "skill_detailDescription_12305321",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305321"
+  },
+  "12305322": {
+    "id": 12305322,
+    "mod": "被动技能",
+    "name": "skill_name_12305322",
+    "description": "skill_description_12305322",
+    "detailDescription": "skill_detailDescription_12305322",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305322"
+  },
+  "12305323": {
+    "id": 12305323,
+    "mod": "被动技能",
+    "name": "skill_name_12305323",
+    "description": "skill_description_12305323",
+    "detailDescription": "skill_detailDescription_12305323",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305323"
+  },
+  "12305324": {
+    "id": 12305324,
+    "mod": "被动技能",
+    "name": "skill_name_12305324",
+    "description": "skill_description_12305324",
+    "detailDescription": "skill_detailDescription_12305324",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305324"
+  },
+  "12305325": {
+    "id": 12305325,
+    "mod": "被动技能",
+    "name": "skill_name_12305325",
+    "description": "skill_description_12305325",
+    "detailDescription": "skill_detailDescription_12305325",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305325"
+  },
+  "12305326": {
+    "id": 12305326,
+    "mod": "被动技能",
+    "name": "skill_name_12305326",
+    "description": "skill_description_12305326",
+    "detailDescription": "skill_detailDescription_12305326",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305326"
+  },
+  "12305327": {
+    "id": 12305327,
+    "mod": "被动技能",
+    "name": "skill_name_12305327",
+    "description": "skill_description_12305327",
+    "detailDescription": "skill_detailDescription_12305327",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305327"
+  },
+  "12305328": {
+    "id": 12305328,
+    "mod": "被动技能",
+    "name": "skill_name_12305328",
+    "description": "skill_description_12305328",
+    "detailDescription": "skill_detailDescription_12305328",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305328"
+  },
+  "12305329": {
+    "id": 12305329,
+    "mod": "被动技能",
+    "name": "skill_name_12305329",
+    "description": "skill_description_12305329",
+    "detailDescription": "skill_detailDescription_12305329",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305329"
+  },
+  "12305330": {
+    "id": 12305330,
+    "mod": "随机属性技能",
+    "name": "skill_name_12305330",
+    "description": "skill_description_12305330",
+    "detailDescription": "skill_detailDescription_12305330",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305330"
+  },
+  "12305331": {
+    "id": 12305331,
+    "mod": "随机属性技能",
+    "name": "skill_name_12305331",
+    "description": "skill_description_12305331",
+    "detailDescription": "skill_detailDescription_12305331",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305331"
+  },
+  "12305332": {
+    "id": 12305332,
+    "mod": "随机属性技能",
+    "name": "skill_name_12305332",
+    "description": "skill_description_12305332",
+    "detailDescription": "skill_detailDescription_12305332",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305332"
+  },
+  "12305333": {
+    "id": 12305333,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600653,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305333",
+    "description": "skill_description_12305333",
+    "detailDescription": "skill_detailDescription_12305333",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305333"
+  },
+  "12305334": {
+    "id": 12305334,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600654,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305334",
+    "description": "skill_description_12305334",
+    "detailDescription": "skill_detailDescription_12305334",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305334"
+  },
+  "12305335": {
+    "id": 12305335,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600655,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305335",
+    "description": "skill_description_12305335",
+    "detailDescription": "skill_detailDescription_12305335",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305335"
+  },
+  "12305336": {
+    "id": 12305336,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600656,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305336",
+    "description": "skill_description_12305336",
+    "detailDescription": "skill_detailDescription_12305336",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305336"
+  },
+  "12305337": {
+    "id": 12305337,
+    "mod": "主动技能",
+    "ExSkillList": [],
+    "cardID": 10600657,
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305337",
+    "description": "skill_description_12305337",
+    "detailDescription": "skill_detailDescription_12305337",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305337"
+  },
+  "12305338": {
+    "id": 12305338,
+    "mod": "被动技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305338",
+    "description": "skill_description_12305338",
+    "detailDescription": "skill_detailDescription_12305338",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305338"
+  },
+  "12305339": {
+    "id": 12305339,
+    "mod": "被动技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305339",
+    "description": "skill_description_12305339",
+    "detailDescription": "skill_detailDescription_12305339",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305339"
+  },
+  "12305340": {
+    "id": 12305340,
+    "mod": "被动技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305340",
+    "description": "skill_description_12305340",
+    "detailDescription": "skill_detailDescription_12305340",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305340"
+  },
+  "12305341": {
+    "id": 12305341,
+    "mod": "被动技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305341",
+    "description": "skill_description_12305341",
+    "detailDescription": "skill_detailDescription_12305341",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305341"
+  },
+  "12305342": {
+    "id": 12305342,
+    "mod": "被动技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305342",
+    "description": "skill_description_12305342",
+    "detailDescription": "skill_detailDescription_12305342",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305342"
+  },
+  "12305343": {
+    "id": 12305343,
+    "mod": "被动技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305343",
+    "description": "skill_description_12305343",
+    "detailDescription": "skill_detailDescription_12305343",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305343"
+  },
+  "12305344": {
+    "id": 12305344,
+    "mod": "被动技能",
+    "name": "skill_name_12305344",
+    "description": "skill_description_12305344",
+    "detailDescription": "skill_detailDescription_12305344",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305344"
+  },
+  "12305345": {
+    "id": 12305345,
+    "mod": "被动技能",
+    "name": "skill_name_12305345",
+    "description": "skill_description_12305345",
+    "detailDescription": "skill_detailDescription_12305345",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305345"
   }
 }

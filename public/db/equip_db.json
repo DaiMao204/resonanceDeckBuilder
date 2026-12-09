@@ -6915,6 +6915,14 @@
         "skillId": 12305275
       }
     ],
-    "Getway": []
+    "Getway": [
+      {
+        "DisplayName": "equip_Getway_11800320_0_DisplayName",
+        "FromLevel": -1,
+        "UIName": "",
+        "Way3": "",
+        "funcId": -1
+      }
+    ]
   }
 }

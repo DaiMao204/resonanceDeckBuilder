@@ -6394,9 +6394,6 @@
     "sideId": 12600026,
     "passiveSkillList": [
       {
-        "skillId": 12301825
-      },
-      {
         "skillId": 12303274
       }
     ],
@@ -10153,5 +10150,101 @@
     "name": "char_name_10001593",
     "identity": "char_identity_10001593",
     "ability": "char_ability_10001593"
+  },
+  "10001610": {
+    "id": 10001610,
+    "quality": "FiveStar",
+    "sideId": 12602257,
+    "passiveSkillList": [],
+    "skillList": [
+      {
+        "num": 3,
+        "skillId": 12301825
+      },
+      {
+        "num": 1,
+        "skillId": 12305349
+      },
+      {
+        "num": 1,
+        "skillId": 12305352
+      }
+    ],
+    "hp_SN": 91000000,
+    "def_SN": 850000,
+    "atk_SN": 870000,
+    "atkSpeed_SN": 1000000,
+    "luck_SN": 0,
+    "talentList": [
+      {
+        "talentId": 12800802
+      },
+      {
+        "talentId": 12800803
+      },
+      {
+        "talentId": 12800800
+      },
+      {
+        "talentId": 12800804
+      },
+      {
+        "talentId": 12800801
+      }
+    ],
+    "breakthroughList": [
+      {
+        "breakthroughId": 12100434
+      },
+      {
+        "breakthroughId": 12100443
+      },
+      {
+        "breakthroughId": 12100437
+      },
+      {
+        "breakthroughId": 12100449
+      },
+      {
+        "breakthroughId": 12100460
+      },
+      {
+        "breakthroughId": 12100433
+      }
+    ],
+    "line": 1,
+    "subLine": 460,
+    "controllerId": 10300738,
+    "equipmentSlotList": [
+      {
+        "tagID": 12600155
+      },
+      {
+        "tagID": 12600161
+      },
+      {
+        "tagID": 12600162
+      }
+    ],
+    "homeSkillList": [
+      {
+        "id": 83900310,
+        "nextIndex": 3,
+        "resonanceLv": 1
+      },
+      {
+        "id": 83900311,
+        "nextIndex": 0,
+        "resonanceLv": 4
+      },
+      {
+        "id": 83900312,
+        "nextIndex": -1,
+        "resonanceLv": 5
+      }
+    ],
+    "name": "char_name_10001610",
+    "identity": "char_identity_10001610",
+    "ability": "char_ability_10001610"
   }
 }

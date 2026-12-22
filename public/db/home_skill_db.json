@@ -2161,5 +2161,26 @@
     "desc": "home_skill_desc_83900309",
     "param": 0.05,
     "homeSkillType": "AddQty"
+  },
+  "83900310": {
+    "id": 83900310,
+    "name": "home_skill_name_83900310",
+    "desc": "home_skill_desc_83900310",
+    "param": 0.03,
+    "homeSkillType": "AddEntrustReward"
+  },
+  "83900311": {
+    "id": 83900311,
+    "name": "home_skill_name_83900311",
+    "desc": "home_skill_desc_83900311",
+    "param": 0.2,
+    "homeSkillType": "AddTypeQty"
+  },
+  "83900312": {
+    "id": 83900312,
+    "name": "home_skill_name_83900312",
+    "desc": "home_skill_desc_83900312",
+    "param": 0.02,
+    "homeSkillType": "AddEntrustReward"
   }
 }

@@ -5754,5 +5754,75 @@
     "desc": "talent_desc_12800799",
     "awakeLv": 5,
     "skillParamOffsetList": null
+  },
+  "12800800": {
+    "id": 12800800,
+    "name": "talent_name_12800800",
+    "desc": "talent_desc_12800800",
+    "awakeLv": 4,
+    "skillParamOffsetList": null
+  },
+  "12800801": {
+    "id": 12800801,
+    "name": "talent_name_12800801",
+    "desc": "talent_desc_12800801",
+    "awakeLv": 6,
+    "skillParamOffsetList": null
+  },
+  "12800802": {
+    "id": 12800802,
+    "name": "talent_name_12800802",
+    "desc": "talent_desc_12800802",
+    "awakeLv": 2,
+    "skillParamOffsetList": null
+  },
+  "12800803": {
+    "id": 12800803,
+    "name": "talent_name_12800803",
+    "desc": "talent_desc_12800803",
+    "awakeLv": 3,
+    "skillParamOffsetList": null
+  },
+  "12800804": {
+    "id": 12800804,
+    "name": "talent_name_12800804",
+    "desc": "talent_desc_12800804",
+    "awakeLv": 5,
+    "skillParamOffsetList": null
+  },
+  "12800805": {
+    "id": 12800805,
+    "name": "talent_name_12800805",
+    "desc": "talent_desc_12800805",
+    "awakeLv": 4,
+    "skillParamOffsetList": null
+  },
+  "12800806": {
+    "id": 12800806,
+    "name": "talent_name_12800806",
+    "desc": "talent_desc_12800806",
+    "awakeLv": 6,
+    "skillParamOffsetList": null
+  },
+  "12800807": {
+    "id": 12800807,
+    "name": "talent_name_12800807",
+    "desc": "talent_desc_12800807",
+    "awakeLv": 2,
+    "skillParamOffsetList": null
+  },
+  "12800808": {
+    "id": 12800808,
+    "name": "talent_name_12800808",
+    "desc": "talent_desc_12800808",
+    "awakeLv": 3,
+    "skillParamOffsetList": null
+  },
+  "12800809": {
+    "id": 12800809,
+    "name": "talent_name_12800809",
+    "desc": "talent_desc_12800809",
+    "awakeLv": 5,
+    "skillParamOffsetList": null
   }
 }

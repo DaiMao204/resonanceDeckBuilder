@@ -13250,6 +13250,9 @@
       },
       {
         "tagId": 12601788
+      },
+      {
+        "tagId": 12602291
       }
     ],
     "name": "card_name_10600476"
@@ -17734,7 +17737,7 @@
   },
   "10600642": {
     "id": 10600642,
-    "idCN": "03中立卡/深渊60期/面包屑",
+    "idCN": "03中立卡/深渊/BS联动/1期/面包屑",
     "color": "Yellow",
     "cost_SN": 0,
     "cardType": "Derive",
@@ -17752,7 +17755,7 @@
   },
   "10600643": {
     "id": 10600643,
-    "idCN": "03中立卡/深渊60期/E99DA2E58C85E5B191",
+    "idCN": "03中立卡/深渊/BS联动/1期/E99DA2E58C85E5B191",
     "color": "Yellow",
     "cost_SN": 0,
     "cardType": "Derive",
@@ -17809,6 +17812,12 @@
       },
       {
         "tagId": 12602270
+      },
+      {
+        "tagId": 12600001
+      },
+      {
+        "tagId": 12601730
       }
     ],
     "name": "card_name_10600645"
@@ -17839,6 +17848,12 @@
       },
       {
         "tagId": 12602282
+      },
+      {
+        "tagId": 12600001
+      },
+      {
+        "tagId": 12601730
       }
     ],
     "name": "card_name_10600646"
@@ -17863,6 +17878,12 @@
       },
       {
         "tagId": 12602254
+      },
+      {
+        "tagId": 12600001
+      },
+      {
+        "tagId": 12601730
       }
     ],
     "name": "card_name_10600647"
@@ -17884,34 +17905,7 @@
         "typeEnum": "number"
       }
     ],
-    "ExActList": [
-      {
-        "condId": 96300009,
-        "des": 80610277
-      },
-      {
-        "condId": 96300010,
-        "des": 80610278
-      },
-      {
-        "condId": 96300018,
-        "des": 80612481,
-        "interValNum": 5,
-        "isNumCond": true,
-        "minNum": 1,
-        "numDuration": 1,
-        "typeEnum": "number"
-      },
-      {
-        "condId": 96300007,
-        "des": 80608012,
-        "interValNum": 1,
-        "isNumCond": false,
-        "minNum": 0,
-        "numDuration": 1,
-        "typeEnum": "number"
-      }
-    ],
+    "ExActList": [],
     "tagList": [
       {
         "tagId": 12600146
@@ -17996,7 +17990,7 @@
   },
   "10600651": {
     "id": 10600651,
-    "idCN": "06敌方/23联动BS/地狱王子/01-切削腿脚",
+    "idCN": "06敌方/23联动BS/地狱王子/被动1-七幕剧/第1幕-切削腿脚/01-切削腿脚",
     "color": "Red",
     "cost_SN": 0,
     "cardType": "UseOnce",
@@ -18005,13 +17999,16 @@
     "tagList": [
       {
         "tagId": 12601403
+      },
+      {
+        "tagId": 12602299
       }
     ],
     "name": "card_name_10600651"
   },
   "10600652": {
     "id": 10600652,
-    "idCN": "06敌方/23联动BS/地狱王子/02-枪火击溃",
+    "idCN": "06敌方/23联动BS/地狱王子/被动1-七幕剧/第2幕-枪火击溃/02-枪火击溃",
     "color": "Red",
     "cost_SN": 0,
     "cardType": "UseOnce",
@@ -18020,13 +18017,16 @@
     "tagList": [
       {
         "tagId": 12601403
+      },
+      {
+        "tagId": 12602298
       }
     ],
     "name": "card_name_10600652"
   },
   "10600653": {
     "id": 10600653,
-    "idCN": "06敌方/23联动BS/地狱王子/03-地狱之炎",
+    "idCN": "06敌方/23联动BS/地狱王子/被动1-七幕剧/第3幕-地狱之炎/03-地狱之炎",
     "color": "Red",
     "cost_SN": 0,
     "cardType": "UseOnce",
@@ -18035,13 +18035,16 @@
     "tagList": [
       {
         "tagId": 12601403
+      },
+      {
+        "tagId": 12602297
       }
     ],
     "name": "card_name_10600653"
   },
   "10600654": {
     "id": 10600654,
-    "idCN": "06敌方/23联动BS/地狱王子/04-泼洒硫酸",
+    "idCN": "06敌方/23联动BS/地狱王子/被动1-七幕剧/第4幕-泼洒硫酸/04-泼洒硫酸",
     "color": "Red",
     "cost_SN": 0,
     "cardType": "UseOnce",
@@ -18050,13 +18053,16 @@
     "tagList": [
       {
         "tagId": 12601403
+      },
+      {
+        "tagId": 12602296
       }
     ],
     "name": "card_name_10600654"
   },
   "10600655": {
     "id": 10600655,
-    "idCN": "06敌方/23联动BS/地狱王子/05-蛇腹剑",
+    "idCN": "06敌方/23联动BS/地狱王子/被动1-七幕剧/第5幕-蛇腹剑/05-蛇腹剑",
     "color": "Red",
     "cost_SN": 0,
     "cardType": "UseOnce",
@@ -18065,13 +18071,16 @@
     "tagList": [
       {
         "tagId": 12601403
+      },
+      {
+        "tagId": 12602295
       }
     ],
     "name": "card_name_10600655"
   },
   "10600656": {
     "id": 10600656,
-    "idCN": "06敌方/23联动BS/地狱王子/06-恐怖的手术",
+    "idCN": "06敌方/23联动BS/地狱王子/被动1-七幕剧/第6幕-恐怖的手术/06-恐怖的手术",
     "color": "Red",
     "cost_SN": 0,
     "cardType": "UseOnce",
@@ -18080,13 +18089,16 @@
     "tagList": [
       {
         "tagId": 12601403
+      },
+      {
+        "tagId": 12602294
       }
     ],
     "name": "card_name_10600656"
   },
   "10600657": {
     "id": 10600657,
-    "idCN": "06敌方/23联动BS/地狱王子/07-飞刀投掷",
+    "idCN": "06敌方/23联动BS/地狱王子/被动1-七幕剧/第7幕-飞刀投掷/07-飞刀投掷",
     "color": "Red",
     "cost_SN": 0,
     "cardType": "UseOnce",
@@ -18095,8 +18107,246 @@
     "tagList": [
       {
         "tagId": 12601403
+      },
+      {
+        "tagId": 12602293
       }
     ],
     "name": "card_name_10600657"
+  },
+  "10600658": {
+    "id": 10600658,
+    "idCN": "00原版/05五星/联动BS/格林/S",
+    "color": "Red",
+    "cost_SN": 50000,
+    "cardType": "Normal",
+    "ExCondList": [],
+    "ExActList": [],
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12600007
+      },
+      {
+        "tagId": 12602301
+      },
+      {
+        "tagId": 12602254
+      }
+    ],
+    "name": "card_name_10600658"
+  },
+  "10600659": {
+    "id": 10600659,
+    "idCN": "00原版/05五星/联动BS/格林/B-0",
+    "color": "Purple",
+    "cost_SN": 0,
+    "cardType": "Normal",
+    "ExCondList": [
+      {
+        "condId": 96200031,
+        "des": 80608005,
+        "interValNum": 12,
+        "isNumCond": true,
+        "minNum": 0,
+        "numDuration": 1,
+        "typeEnum": "number"
+      }
+    ],
+    "ExActList": [],
+    "tagList": [
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12602301
+      },
+      {
+        "tagId": 12602254
+      }
+    ],
+    "name": "card_name_10600659"
+  },
+  "10600660": {
+    "id": 10600660,
+    "idCN": "00原版/05五星/联动BS/格林/B-1",
+    "color": "Purple",
+    "cost_SN": 30000,
+    "cardType": "UseOnce",
+    "ExCondList": [],
+    "ExActList": [],
+    "tagList": [
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12602301
+      },
+      {
+        "tagId": 12602194
+      },
+      {
+        "tagId": 12602254
+      }
+    ],
+    "name": "card_name_10600660"
+  },
+  "10600661": {
+    "id": 10600661,
+    "idCN": "00原版/05五星/联动BS/格林/B-2",
+    "color": "Purple",
+    "cost_SN": 30000,
+    "cardType": "UseOnce",
+    "ExCondList": [],
+    "ExActList": [],
+    "tagList": [
+      {
+        "tagId": 12600073
+      },
+      {
+        "tagId": 12602301
+      },
+      {
+        "tagId": 12600244
+      },
+      {
+        "tagId": 12601732
+      }
+    ],
+    "name": "card_name_10600661"
+  },
+  "10600662": {
+    "id": 10600662,
+    "idCN": "00原版/05五星/联动BS/格林/A-0",
+    "color": "Red",
+    "cost_SN": 20000,
+    "cardType": "Normal",
+    "ExCondList": [],
+    "ExActList": [],
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12602301
+      },
+      {
+        "tagId": 12602302
+      },
+      {
+        "tagId": 12602254
+      }
+    ],
+    "name": "card_name_10600662"
+  },
+  "10600663": {
+    "id": 10600663,
+    "idCN": "00原版/05五星/联动BS/格林/A-1",
+    "color": "Red",
+    "cost_SN": 20000,
+    "cardType": "Normal",
+    "ExCondList": [],
+    "ExActList": [],
+    "tagList": [
+      {
+        "tagId": 12600145
+      },
+      {
+        "tagId": 12602301
+      },
+      {
+        "tagId": 12602303
+      },
+      {
+        "tagId": 12600149
+      },
+      {
+        "tagId": 12600275
+      },
+      {
+        "tagId": 12602254
+      }
+    ],
+    "name": "card_name_10600663"
+  },
+  "10600664": {
+    "id": 10600664,
+    "idCN": "00原版/05五星/联动BS/格林/A-2",
+    "color": "Blue",
+    "cost_SN": 0,
+    "cardType": "Derive",
+    "ExCondList": [],
+    "ExActList": [],
+    "tagList": [
+      {
+        "tagId": 12600009
+      },
+      {
+        "tagId": 12602301
+      },
+      {
+        "tagId": 12602304
+      },
+      {
+        "tagId": 12600082
+      },
+      {
+        "tagId": 12600466
+      },
+      {
+        "tagId": 12602254
+      }
+    ],
+    "name": "card_name_10600664"
+  },
+  "10600665": {
+    "id": 10600665,
+    "idCN": "00原版/05五星/联动BS/玛丽·安/S",
+    "color": "Purple",
+    "cost_SN": 50000,
+    "cardType": "Normal",
+    "ExCondList": [],
+    "ExActList": [],
+    "tagList": [
+      {
+        "tagId": 12600007
+      },
+      {
+        "tagId": 12600073
+      }
+    ],
+    "name": "card_name_10600665"
+  },
+  "10600666": {
+    "id": 10600666,
+    "idCN": "00原版/05五星/联动BS/玛丽·安/B",
+    "color": "Yellow",
+    "cost_SN": 30000,
+    "cardType": "Normal",
+    "ExCondList": [],
+    "ExActList": [],
+    "tagList": [
+      {
+        "tagId": 12600146
+      }
+    ],
+    "name": "card_name_10600666"
+  },
+  "10600667": {
+    "id": 10600667,
+    "idCN": "00原版/05五星/联动BS/玛丽·安/A",
+    "color": "Green",
+    "cost_SN": 10000,
+    "cardType": "Normal",
+    "ExCondList": [],
+    "ExActList": [],
+    "tagList": [
+      {
+        "tagId": 12600028
+      }
+    ],
+    "name": "card_name_10600667"
   }
 }

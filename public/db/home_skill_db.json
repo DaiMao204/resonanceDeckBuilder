@@ -2182,5 +2182,26 @@
     "desc": "home_skill_desc_83900312",
     "param": 0.02,
     "homeSkillType": "AddEntrustReward"
+  },
+  "83900313": {
+    "id": 83900313,
+    "name": "home_skill_name_83900313",
+    "desc": "home_skill_desc_83900313",
+    "param": 0.03,
+    "homeSkillType": "AddPassengerGains"
+  },
+  "83900314": {
+    "id": 83900314,
+    "name": "home_skill_name_83900314",
+    "desc": "home_skill_desc_83900314",
+    "param": 0.02,
+    "homeSkillType": "RisePrisonExtraRate"
+  },
+  "83900315": {
+    "id": 83900315,
+    "name": "home_skill_name_83900315",
+    "desc": "home_skill_desc_83900315",
+    "param": 0.02,
+    "homeSkillType": "AddPassengerGains"
   }
 }

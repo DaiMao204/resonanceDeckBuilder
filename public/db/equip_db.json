@@ -6924,5 +6924,47 @@
         "funcId": -1
       }
     ]
+  },
+  "11800321": {
+    "id": 11800321,
+    "name": "equip_name_11800321",
+    "des": "equip_des_11800321",
+    "equipTagId": 12600162,
+    "quality": "Orange",
+    "skillList": [
+      {
+        "skillId": 12305344
+      }
+    ],
+    "Getway": [
+      {
+        "DisplayName": "equip_Getway_11800321_0_DisplayName",
+        "FromLevel": -1,
+        "UIName": "",
+        "Way3": "",
+        "funcId": -1
+      }
+    ]
+  },
+  "11800322": {
+    "id": 11800322,
+    "name": "equip_name_11800322",
+    "des": "equip_des_11800322",
+    "equipTagId": 12600162,
+    "quality": "Orange",
+    "skillList": [
+      {
+        "skillId": 12305345
+      }
+    ],
+    "Getway": [
+      {
+        "DisplayName": "equip_Getway_11800322_0_DisplayName",
+        "FromLevel": -1,
+        "UIName": "",
+        "Way3": "",
+        "funcId": -1
+      }
+    ]
   }
 }

@@ -18098,7 +18098,7 @@
   },
   "10600657": {
     "id": 10600657,
-    "idCN": "06敌方/23联动BS/地狱王子/被动1-七幕剧/第7幕-飞刀投掷/07-飞刀投掷",
+    "idCN": "06敌方/23联动BS/地狱王子/被动1-七幕剧/第7幕-飞刀连发/07-飞刀连发",
     "color": "Red",
     "cost_SN": 0,
     "cardType": "UseOnce",
@@ -18315,6 +18315,15 @@
       },
       {
         "tagId": 12600073
+      },
+      {
+        "tagId": 12602074
+      },
+      {
+        "tagId": 12602282
+      },
+      {
+        "tagId": 12602254
       }
     ],
     "name": "card_name_10600665"
@@ -18325,11 +18334,24 @@
     "color": "Yellow",
     "cost_SN": 30000,
     "cardType": "Normal",
-    "ExCondList": [],
+    "ExCondList": [
+      {
+        "condId": 96200031,
+        "des": 80608005,
+        "interValNum": 12,
+        "isNumCond": true,
+        "minNum": 0,
+        "numDuration": 1,
+        "typeEnum": "number"
+      }
+    ],
     "ExActList": [],
     "tagList": [
       {
         "tagId": 12600146
+      },
+      {
+        "tagId": 12602254
       }
     ],
     "name": "card_name_10600666"
@@ -18345,6 +18367,9 @@
     "tagList": [
       {
         "tagId": 12600028
+      },
+      {
+        "tagId": 12601788
       }
     ],
     "name": "card_name_10600667"

@@ -10752,5 +10752,9 @@
   "talent_desc_12800805": "HP +35%",
   "talent_name_12800800": "Vitality",
   "talent_name_12800803": "Requiem",
-  "talent_name_12800805": "Vitality"
+  "talent_name_12800805": "Vitality",
+  "home_skill_desc_83900313": "Transport revenue +%s%%.",
+  "home_skill_desc_83900314": "Reforming Center extra production rate +%s%%.",
+  "home_skill_desc_83900315": "Transport revenue +%s%%.",
+  "tag_tagName_12602340": "Fissure Recruit"
 }

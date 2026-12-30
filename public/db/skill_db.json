@@ -130903,7 +130903,41 @@
     "ExSkillList": [],
     "cardID": 10600665,
     "desParamList": [],
-    "skillParamList": [],
+    "skillParamList": [
+      {
+        "skillRateA_SN": 600000
+      },
+      {
+        "skillRateA_SN": 618000
+      },
+      {
+        "skillRateA_SN": 636000
+      },
+      {
+        "skillRateA_SN": 654000
+      },
+      {
+        "skillRateA_SN": 672000
+      },
+      {
+        "skillRateA_SN": 690000
+      },
+      {
+        "skillRateA_SN": 708000
+      },
+      {
+        "skillRateA_SN": 726000
+      },
+      {
+        "skillRateA_SN": 744000
+      },
+      {
+        "skillRateA_SN": 762000
+      },
+      {
+        "skillRateA_SN": 780000
+      }
+    ],
     "name": "skill_name_12305366",
     "description": "skill_description_12305366",
     "detailDescription": "skill_detailDescription_12305366",
@@ -131139,5 +131173,127 @@
     "description": "skill_description_12305387",
     "detailDescription": "skill_detailDescription_12305387",
     "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305387"
+  },
+  "12305388": {
+    "id": 12305388,
+    "mod": "被动技能",
+    "name": "skill_name_12305388",
+    "description": "skill_description_12305388",
+    "detailDescription": "skill_detailDescription_12305388",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305388"
+  },
+  "12305389": {
+    "id": 12305389,
+    "mod": "被动技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305389",
+    "description": "skill_description_12305389",
+    "detailDescription": "skill_detailDescription_12305389",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305389"
+  },
+  "12305390": {
+    "id": 12305390,
+    "mod": "被动技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305390",
+    "description": "skill_description_12305390",
+    "detailDescription": "skill_detailDescription_12305390",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305390"
+  },
+  "12305391": {
+    "id": 12305391,
+    "mod": "被动技能",
+    "ExSkillList": [],
+    "desParamList": [],
+    "skillParamList": [],
+    "name": "skill_name_12305391",
+    "description": "skill_description_12305391",
+    "detailDescription": "skill_detailDescription_12305391",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305391"
+  },
+  "12305392": {
+    "id": 12305392,
+    "mod": "被动技能",
+    "skillParamList": [],
+    "name": "skill_name_12305392",
+    "description": "skill_description_12305392",
+    "detailDescription": "skill_detailDescription_12305392",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305392"
+  },
+  "12305393": {
+    "id": 12305393,
+    "mod": "被动技能",
+    "skillParamList": [],
+    "name": "skill_name_12305393",
+    "description": "skill_description_12305393",
+    "detailDescription": "skill_detailDescription_12305393",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305393"
+  },
+  "12305394": {
+    "id": 12305394,
+    "mod": "被动技能",
+    "skillParamList": [],
+    "name": "skill_name_12305394",
+    "description": "skill_description_12305394",
+    "detailDescription": "skill_detailDescription_12305394",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305394"
+  },
+  "12305395": {
+    "id": 12305395,
+    "mod": "被动技能",
+    "skillParamList": [],
+    "name": "skill_name_12305395",
+    "description": "skill_description_12305395",
+    "detailDescription": "skill_detailDescription_12305395",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305395"
+  },
+  "12305396": {
+    "id": 12305396,
+    "mod": "被动技能",
+    "skillParamList": [],
+    "name": "skill_name_12305396",
+    "description": "skill_description_12305396",
+    "detailDescription": "skill_detailDescription_12305396",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305396"
+  },
+  "12305397": {
+    "id": 12305397,
+    "mod": "被动技能",
+    "skillParamList": [],
+    "name": "skill_name_12305397",
+    "description": "skill_description_12305397",
+    "detailDescription": "skill_detailDescription_12305397",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305397"
+  },
+  "12305398": {
+    "id": 12305398,
+    "mod": "被动技能",
+    "skillParamList": [],
+    "name": "skill_name_12305398",
+    "description": "skill_description_12305398",
+    "detailDescription": "skill_detailDescription_12305398",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305398"
+  },
+  "12305399": {
+    "id": 12305399,
+    "mod": "被动技能",
+    "skillParamList": [],
+    "name": "skill_name_12305399",
+    "description": "skill_description_12305399",
+    "detailDescription": "skill_detailDescription_12305399",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305399"
+  },
+  "12305400": {
+    "id": 12305400,
+    "mod": "被动技能",
+    "skillParamList": [],
+    "name": "skill_name_12305400",
+    "description": "skill_description_12305400",
+    "detailDescription": "skill_detailDescription_12305400",
+    "leaderCardConditionDesc": "skill_leaderCardConditionDesc_12305400"
   }
 }
